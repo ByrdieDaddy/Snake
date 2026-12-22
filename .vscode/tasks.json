@@ -1,0 +1,35 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Build Snake",
+            "command": "clang++",
+            "args": [
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-I/opt/local/include",
+                "-I${workspaceFolder}/include",
+                "-L/opt/local/lib",
+                "${workspaceFolder}/main.cpp",
+                "${workspaceFolder}/src/Grid.cpp",
+                "${workspaceFolder}/src/Snake.cpp",
+                "${workspaceFolder}/src/Food.cpp",
+                "${workspaceFolder}/src/Button.cpp",
+                "-lraylib",
+                "-o",
+                "${workspaceFolder}/Snake"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

@@ -6,23 +6,26 @@ int main()
     static constexpr int SCREEN_HEIGHT = 600;
 
     InitWindow(SCREEN_WIDTH, SCREEN_HEIGHT, "Snake");
+    InitAudioDevice();
     SetTargetFPS(60);
 
-    Game game;
-
-
-    while (!WindowShouldClose())
     {
+        Game game;
 
-        game.update();
+        while (!WindowShouldClose())
+        {
 
-        BeginDrawing();
+            game.update();
 
-        ClearBackground(RAYWHITE);
+            BeginDrawing();
 
-        game.draw();
-        EndDrawing();
+            ClearBackground(RAYWHITE);
+
+            game.draw();
+            EndDrawing();
+        }
     }
+    CloseAudioDevice();
     CloseWindow();
     return 0;
 }

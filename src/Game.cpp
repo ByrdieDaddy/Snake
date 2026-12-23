@@ -50,6 +50,7 @@ void Game::update()
                 score++;
                 snake.grow();
                 food.spawnFood(snake);
+                audioManager.playSound();
 
             }
             break;

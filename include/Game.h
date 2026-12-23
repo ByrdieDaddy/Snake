@@ -5,6 +5,7 @@
 #include "Food.h"
 #include "Grid.h"
 #include "Snake.h"
+#include "AudioManager.h"
 
 enum class GameState {
     MENU,
@@ -21,6 +22,8 @@ class Game {
         Food food;
         Grid grid;
         Snake snake;
+        AudioManager audioManager;
+        
         GameState gameState;
 
         float moveTimer;

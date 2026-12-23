@@ -18,6 +18,7 @@
                 "${workspaceFolder}/src/Snake.cpp",
                 "${workspaceFolder}/src/Food.cpp",
                 "${workspaceFolder}/src/Button.cpp",
+                "${workspaceFolder}/src/Game.cpp",
                 "-lraylib",
                 "-o",
                 "${workspaceFolder}/Snake"
